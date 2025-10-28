@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RS Panti Wilasa dr. Cipto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo-container">
+      <img src="web/logo1.png" alt="Logo RS Panti Wilasa" class="logo">
+      <h1>RS Panti Wilasa dr. Cipto</h1>
+    </div>
+    <ul>
+      <li><a onclick="showPage('home')" class="active">Home</a></li>
+      <li><a onclick="showPage('tentang')">Tentang RS</a></li>
+      <li><a onclick="showPage('fasilitas')">Fasilitas</a></li>
+      <li><a onclick="showPage('promo')">Promo</a></li>
+      <li><a onclick="showPage('video')">Video</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home -->
+  <section id="home" class="active" style="max-width:100%; background:none; box-shadow:none; border-radius:0; padding:0; margin:0;">
+    <header>
+      <div class="welcome fade-loop">
+        <h2>Selamat Datang di RS Panti Wilasa dr. Cipto</h2>
+      </div>
+    </header>
+
+    <!-- Informasi Rumah Sakit -->
+    <div class="info-container">
+      <h2>Informasi Rumah Sakit</h2>
+      <div class="info-box">
+        <h3>📍 Alamat</h3>
+        <p>Jalan Dokter Cipto No.50, Bugangan, Semarang Timur, Kota Semarang, Jawa Tengah 50123</p>
+      </div>
+      <div class="info-box">
+        <h3>📞 Telepon</h3>
+        <p>Pusat Informasi: (024) 3546-040<br>
+           Pemesanan Ambulance: (024) 3546-040 (24 Jam)</p>
+      </div>
+      <div class="info-box">
+        <h3>📧 Email</h3>
+        <p>info@pantiwilasa.com</p>
+      </div>
+      <div class="info-box">
+        <h3>⏰ Jam Operasional</h3>
+        <p><b>Instalasi Gawat Darurat:</b> 24 Jam<br>
+           <b>Rawat Jalan:</b><br>
+           Senin - Jumat: 08.00 - 21.00 WIB<br>
+           Sabtu: 08.00 - 18.00 WIB<br>
+           Minggu: 09.00 - 16.00 WIB</p>
+      </div>
+    </div>
+
+    <!-- Sosial Media -->
+    <div class="sosmed-container">
+      <img src="web/logo1.png" alt="Logo RS" class="sosmed-logo">
+      <h3>RS Panti Wilasa dr Cipto</h3>
+      <p>Ikuti Kami</p>
+      <div class="sosmed-icons">
+        <a href="https://share.google/nPrO2Jitj7TNyiXAC" target="_blank">
+          <img src="web/fb.png" alt="Facebook">
+        </a>
+        <a href="https://youtube.com/@portalrspwdc2881?si=Uwmp_GO5sXWsS0M2" target="_blank">
+          <img src="web/yt.png" alt="YouTube">
+        </a>
+        <a href="https://www.tiktok.com/@pantiwilasa_dr.cipto?is_from_webapp=1&sender_device=pc" target="_blank">
+          <img src="web/tiktok.png" alt="TikTok">
+        </a>
+        <a href="https://pwcipto.online/" target="_blank">
+          <img src="web/logo.jpeg" alt="Website Resmi">
+        </a>
+        <a href="https://pwcipto.online/" target="_blank">
+          <img src="web/ig.jpeg" alt="Instagram">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang RS -->
+  <section id="tentang">
+    <h2></h2>
+    <p style="text-align: justify; margin-bottom: 20px;">
+      RS Panti Wilasa dr Cipto adalah rumah sakit terkemuka di Semarang yang telah melayani masyarakat dengan dedikasi tinggi selama bertahun-tahun.
+    </p>
+    <p style="text-align: justify; margin-bottom: 20px;">
+      Rumah Sakit Panti Wilasa Dr. Cipto adalah salah satu institusi pelayanan kesehatan di bawah naungan Yayasan Kristen Untuk Kesehatan Umum (YAKKUM) yang berdiri sejak 19 Januari 1950 di Semarang, Jawa Tengah. Sejak awal berdirinya, rumah sakit ini berkomitmen menyediakan layanan kesehatan yang berkualitas melalui staf berdedikasi dan profesional, dengan dukungan teknologi terkini serta fasilitas berstandar tinggi bagi masyarakat. Sebagai bagian dari YAKKUM, kami terus berupaya meningkatkan layanan kesehatan yang holistik dan komprehensif, serta membangun kepercayaan dengan pasien dan masyarakat melalui interaksi yang tulus dan penuh perhatian.
+    </p>
+    <p style="text-align: justify; margin-bottom: 40px;">
+      Berdasarkan Permenkes No. 12 Tahun 2020 tentang Akreditasi Rumah Sakit Bab II Pasal 3, setiap rumah sakit wajib terakreditasi setiap 4 (empat) tahun sekali. RS Panti Wilasa dr Cipto yang merupakan rumah sakit kelas C telah memperoleh akreditasi paripurna pada tahun 2022.
+    </p>
+
+    <div class="about-box visi" style="margin-top: 40px;">
+      <h3>Visi</h3>
+      <p>Menjadi rumah sakit terdepan di Indonesia dalam memberikan pelayanan kesehatan berkualitas,
+        terintegrasi, dan terpercaya dengan pendekatan yang manusiawi.</p>
+    </div>
+
+    <div class="about-box misi">
+      <h3>Misi</h3>
+      <ul>
+        <li>Memberikan pelayanan kesehatan yang aman, bermutu, dan terpercaya.</li>
+        <li>Mengembangkan kompetensi sumber daya manusia untuk memberikan pelayanan prima.</li>
+        <li>Menyediakan fasilitas dan teknologi kesehatan modern yang mendukung pelayanan berkualitas.</li>
+        <li>Menciptakan lingkungan kerja yang kondusif dan berorientasi pada kepuasan pasien.</li>
+        <li>Menyelenggarakan pendidikan dan penelitian di bidang kesehatan.</li>
+      </ul>
+    </div>
+
+    <div class="about-box moto">
+      <h3>Moto</h3>
+      <p>Kami menolong Tuhan menyembuhkan.</p>
+    </div>
+
+    <div class="about-box layanan">
+      <h3>Layanan Rumah Sakit</h3>
+      <ol>
+        <li>IGD 24 jam</li>
+        <li>Rawat jalan</li>
+        <li>Rawat inap dan isolasi</li>
+        <li>Pelayanan Intensif</li>
+        <li>Pelayanan Hemodialisis</li>
+        <li>Kamar Operasi</li>
+        <li>Kamar Bersalin</li>
+        <li>Unit Penunjang Medik</li>
+        <li>Home Care</li>
+        <li>Telemedicine</li>
+        <li>Medical Check Up</li>
+        <li>Imunocare</li>
+        <li>Administrasi Umum</li>
+        <li>Keuangan</li>
+        <li>Tim / Komite</li>
+      </ol>
+    </div>
+
+      <div class="about-box layanan">
+  <h3>Layanan Rumah Sakit</h3>
+  <p style="text-align: justify; margin-bottom: 15px;">
+    Rumah Sakit Panti Wilasa Dr. Cipto memberikan pelayanan kepada pasien BPJS, Umum, Asuransi, maupun kerja sama. 
+    Saat ini, dengan rincian sebagai berikut:
+  </p>
+
+  <ul style="margin-bottom: 20px;">
+    <li>Kelas VIP</li>
+    <li>Kelas 1</li>
+    <li>Kelas 2</li>
+    <li>Kelas 3</li>
+    <li>Ruang ICU</li>
+    <li>Ruang NICU</li>
+    <li>Ruang HCU</li>
+    <li>Ruang Perinatologi</li>
+    <li>Ruang Isolasi</li>
+  </ul>
+
+  <p style="text-align: justify; margin-bottom: 20px;">
+    Selain kapasitas tempat tidur, Rumah Sakit juga memiliki fasilitas tambahan:
+  </p>
+  <ul style="margin-bottom: 20px;">
+    <li>tempat tidur untuk pelayanan Hemodialisa</li>
+    <li>tempat tidur untuk pelayanan IRB</li>
+    <li>tempat tidur untuk pelayanan IGD</li>
+  </ul>
+
+  <p style="text-align: justify; margin-bottom: 15px;">
+    Pelayanan spesialis yang diberikan meliputi 4 Spesialis Dasar serta berbagai spesialis lainnya seperti Jantung, Paru, Urologi, Mata, THT, Kulit, Gigi, 
+    Penunjang Medik, dan beberapa Subspesialis. Seluruh pelayanan didukung oleh dokter spesialis dan subspesialis, baik purna waktu maupun paruh waktu.
+  </p>
+   </ol>
+    </div>
+  
+    <!-- Struktur Organisasi -->
+    <h2>Struktur Organisasi</h2>
+    <div class="mt-5">
+      <img src="web/struktur.png" 
+           alt="Struktur Organisasi RS Panti Wilasa Dr. Cipto" 
+           class="img-fluid shadow rounded"
+           style="max-width: 350px; height: auto; margin: 0 auto;">
+    </div>
+  </section>
+
+  <!-- Fasilitas -->
+  <section id="fasilitas">
+    <div class="fasilitas">
+      <div class="card">
+        <img src="web/IGD.jpg" alt="Foto ruang IGD RS Panti Wilasa">
+        <h3>Instalasi Gawat Darurat (IGD)</h3>
+        <p>Pelayanan 24 jam dengan tenaga medis siap siaga.</p>
+      </div>
+      <div class="card">
+        <img src="web/rawat inap.webp" alt="Foto kamar rawat inap RS Panti Wilasa">
+        <h3>Rawat Inap</h3>
+        <p>Kamar rawat inap yang nyaman dan mendukung pemulihan pasien.</p>
+      </div>
+      <div class="card">
+        <img src="web/ICU.jpg" alt="Foto ruang ICU RS Panti Wilasa">
+        <h3>ICU</h3>
+        <p>Ruang perawatan intensif dengan peralatan canggih dan tim berpengalaman.</p>
+      </div>
+      <div class="card">
+        <img src="web/rawat jalan.png" alt="Foto ruang rawat jalan RS Panti Wilasa">
+        <h3>Rawat Jalan</h3>
+        <p>Layanan rawat jalan dengan dokter spesialis dan umum.</p>
+      </div>
+      <div class="card">
+        <img src="web/laboratorium.png" alt="Foto ruang laboratorium RS Panti Wilasa">
+        <h3>Laboratorium</h3>
+        <p>Layanan pemeriksaan laboratorium dengan peralatan modern.</p>
+      </div>
+      <div class="card">
+        <img src="web/radiologi.jpg" alt="Foto ruang radiologi RS Panti Wilasa">
+        <h3>Radiologi</h3>
+        <p>Pemeriksaan radiologi dengan teknologi terkini.</p>
+      </div>
+      <div class="card">
+        <img src="web/hemodialisis.jpg" alt="Foto ruang hemodialisis RS Panti Wilasa">
+        <h3>Hemodialisis</h3>
+        <p>Pelayanan hemodialisis untuk pasien dengan kebutuhan khusus.</p>
+      </div>
+      <div class="card">
+        <img src="web/ruang bersalin.jpg" alt="Foto ruang bersalin RS Panti Wilasa">
+        <h3>Ruang Bersalin</h3>
+        <p>Fasilitas bersalin yang nyaman dengan tenaga medis berpengalaman.</p>
+      </div>
+      <div class="card">
+        <img src="web/FARMASI.jpg" alt="Foto ruang farmasi RS Panti Wilasa">
+        <h3>Farmasi</h3>
+        <p>Penyediakan obat-obatan lengkap dan berkualitas yang dilayani oleh apoteker profesional.</p>
+      </div>
+      <div class="card">
+        <img src="web/KANTIN.jpg" alt="Foto kantin RS Panti Wilasa">
+        <h3>Kantin</h3>
+        <p>Menyediakan aneka makanan dan minuman sehat untuk pasien, keluarga, dan staf rumah sakit.</p>
+      </div>
+      <div class="card">
+        <img src="web/PENDAFTARAN.jpg" alt="Foto ruang pendaftaran RS Panti Wilasa">
+        <h3>Pendaftaran</h3>
+        <p>Layanan registrasi pasien rawat jalan dan rawat inap dengan proses yang cepat dan ramah.</p>
+      </div>
+      <div class="card">
+        <img src="web/IPAL.jpg" alt="Foto IPAL RS Panti Wilasa">
+        <h3>IPAL</h3>
+        <p>Instalasi pengolahan air limbah yang menjamin limbah rumah sakit aman dan ramah lingkungan.</p>
+      </div>
+       <div class="card">
+        <img src="web/MCU.png" alt="Foto ruang bersalin RS Panti Wilasa">
+        <h3>MCU</h3>
+        <p>Layanan deteksi dini yang membantu Anda mengenali dan mencegah masalah kesehatan sebelum terlambat.</p>
+      </div>
+      <div class="card">
+        <img src="web/oprasi1.jpg" alt="Foto ruang bersalin RS Panti Wilasa">
+        <h3>Ruang Oprasi</h3>
+        <p>Fasilitas steril berteknologi modern yang didukung tim bedah berpengalaman untuk tindakan medis yang aman dan akurat.</p>
+    </div>
+    </div>
+  </section>
+  
+  <!-- Promo -->
+  <section id="promo">
+    </h2>
+    <div class="promo-list">
+      <div class="promo-item">
+        <img src="web/promo cirsusisi.png" alt="Promo Cirsusisi" onclick="openImage(this)">
+        <h3>Promo Cirsusisi</h3>
+        <p>Paket khusus tindakan cirsusisi dengan harga lebih terjangkau.</p>
+      </div>
+      <div class="promo-item">
+        <img src="web/promo ERACS.jpg" alt="Promo ERACS" onclick="openImage(this)">
+        <h3>Promo ERACS</h3>
+        <p>Enhanced Recovery After Cesarean Surgery untuk pemulihan lebih cepat.</p>
+      </div>
+      <div class="promo-item">
+        <img src="web/promo nyeri otot dan sendi.jpg" alt="Promo Nyeri Otot dan Sendi" onclick="openImage(this)">
+        <h3>Promo Nyeri Otot & Sendi</h3>
+        <p>Layanan khusus untuk mengatasi nyeri otot dan sendi dengan metode modern.</p>
+      </div>
+      <div class="promo-item">
+        <img src="web/promo paket eswl.jpg" alt="Promo Paket ESWL" onclick="openImage(this)">
+        <h3>Promo Paket ESWL</h3>
+        <p>Penanganan batu ginjal tanpa operasi dengan metode ESWL.</p>
+      </div>
+      <div class="promo-item">
+        <img src="web/promo senam hamil.jpg" alt="Promo Senam Hamil" onclick="openImage(this)">
+        <h3>Promo Senam Hamil</h3>
+        <p>Program senam hamil untuk kesehatan ibu dan janin.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal untuk gambar -->
+  <div id="imgModal" class="modal" onclick="closeImage()">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modalImg">
+    <div id="caption"></div>
+  </div>
+
+  <!-- Video -->
+  <section id="video">
+    <h2></h2>
+    <p style="text-align: center; margin-bottom: 20px;">
+      Saksikan profil RS Panti Wilasa Dr. Cipto yang memperlihatkan komitmen kami dalam memberikan pelayanan kesehatan terbaik untuk masyarakat.
+    </p>
+    <div class="video-container">
+      <iframe 
+        src="https://www.youtube.com/embed/vnbZkoYtxaI" 
+        title="Profil RS Panti Wilasa Dr Cipto" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-info">
+      <div class="info-item">
+      <span>Alamat:</span>Jalan Dokter Cipto No.50, Bugangan, Semarang Timur, Kota Semarang, Jawa Tengah 50123
+      </div>
+      <div class="info-item">
+      <span>Pemesanan Ambulance:</span>(024) 3546-040 (24 Jam)
+      </div>
+      <div class="info-item">
+      <span>Pusat Informasi:</span>(024) 3546-040
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
